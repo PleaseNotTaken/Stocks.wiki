@@ -9,7 +9,7 @@ Fundamental analysis is a method of evaluating a security in an attempt to measu
 * [Balance Sheet](https://github.com/PleaseNotTaken/Stocks/wiki/Balance-Sheet)
 * [Cash Flow Statement](https://github.com/PleaseNotTaken/Stocks/wiki/Cash-Flow-Statement)
 
-Financial statements is a good starting point to determine the [intrinsic value](https://github.com/PleaseNotTaken/Stocks/wiki/Intrinsic-value) of a company.
+Evaluating Financial statements is a good method to determine the [intrinsic value](https://github.com/PleaseNotTaken/Stocks/wiki/Intrinsic-value) of a company.
 
 ## Fundamental Analysis Ratios
 *
