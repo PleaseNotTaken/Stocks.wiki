@@ -12,6 +12,9 @@ Fundamental analysis is a method of evaluating a security in an attempt to measu
 Evaluating Financial statements is a good method to determine the [intrinsic value](https://github.com/PleaseNotTaken/Stocks/wiki/Intrinsic-value) of a company.
 
 ## Fundamental Analysis Ratios
-*
-*
-*
+* Price/Earnings
+* Price/Book Value
+* Debt/Equity
+* Return on Equity
+* Current Ratio
+* Net Profit Margin
