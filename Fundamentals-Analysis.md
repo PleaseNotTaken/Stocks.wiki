@@ -1,5 +1,3 @@
-# Fundamentals Analysis
-
 Fundamental analysis is a method of evaluating a security in an attempt to measure its [intrinsic value](https://github.com/PleaseNotTaken/Stocks/wiki/Intrinsic-value).
 
 
