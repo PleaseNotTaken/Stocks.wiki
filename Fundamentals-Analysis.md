@@ -1,3 +1,3 @@
 # Fundamentals Analysis
 
-* https://github.com/PleaseNotTaken/Stocks/wiki/Balance-Sheet
+* [Balance Sheet](https://github.com/PleaseNotTaken/Stocks/wiki/Balance-Sheet)
