@@ -1,4 +1,3 @@
-# Fundamentals Analysis
 
 ## Financial Statements
 * [Income Statement](https://github.com/PleaseNotTaken/Stocks/wiki/Income-Statement)
@@ -7,7 +6,7 @@
 
 ***
 
-* Fundamental Analysis Ratios
+##Fundamental Analysis Ratios
 *
 *
 *
