@@ -1,6 +1,5 @@
 **Catagories**
-* Assets
-* Liabilities
-* Owners Equity
+* Revenues
+* Expenses
 
 ***
