@@ -1,1 +1,6 @@
 **Categories**
+* Operations
+* Investments
+* Debt
+
+***
