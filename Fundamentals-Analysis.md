@@ -1,9 +1,8 @@
 # Fundamentals Analysis
 
-Fundamental analysis is a method of evaluating a security in an attempt to measure its intrinsic value
+Fundamental analysis is a method of evaluating a security in an attempt to measure its [intrinsic value](https://github.com/PleaseNotTaken/Stocks/wiki/Income-Statement).
 
-Read more: Fundamental Analysis http://www.investopedia.com/terms/f/fundamentalanalysis.asp#ixzz4pTkR8CO9 
-Follow us: Investopedia on Facebook
+
 
 ## Financial Statements
 * [Income Statement](https://github.com/PleaseNotTaken/Stocks/wiki/Income-Statement)
