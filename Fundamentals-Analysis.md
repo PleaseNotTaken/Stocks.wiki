@@ -9,7 +9,7 @@ Fundamental analysis is a method of evaluating a security in an attempt to measu
 * [Balance Sheet](https://github.com/PleaseNotTaken/Stocks/wiki/Balance-Sheet)
 * [Cash Flow Statement](https://github.com/PleaseNotTaken/Stocks/wiki/Cash-Flow-Statement)
 
-***
+
 
 ## Fundamental Analysis Ratios
 *
