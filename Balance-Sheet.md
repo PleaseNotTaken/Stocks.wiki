@@ -1,4 +1,4 @@
-**Income Statement Catagories**
+**Catagories**
 * Assets
 * Liabilities
 * Owners Equity
