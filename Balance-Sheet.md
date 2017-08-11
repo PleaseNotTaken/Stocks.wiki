@@ -1,4 +1,4 @@
-**Catagories**
+**Categories**
 * Assets
 * Liabilities
 * Owners Equity
