@@ -1,6 +1,6 @@
 Fundamental analysis is a method of evaluating a security in an attempt to measure its [intrinsic value](https://github.com/PleaseNotTaken/Stocks/wiki/Intrinsic-value).
 
-_ Value investors make money by buying good businesses at a price way below the intrinsic value. _
+_Value investors make money by buying good businesses at a price way below the intrinsic value._
 
 ## Financial Statements
 * [Income Statement](https://github.com/PleaseNotTaken/Stocks/wiki/Income-Statement)
