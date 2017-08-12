@@ -16,3 +16,4 @@ Evaluating Financial statements is a good method to determine the [intrinsic val
 * Return on Equity
 * Current Ratio
 * Net Profit Margin
+test
